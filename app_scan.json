@@ -1,0 +1,570 @@
+[
+  {
+    "app": "Grammarly",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89e3\u9501Grammarly\u9ad8\u7ea7\u8ba2\u9605\nGrammarly\u9ad8\u7ea7\u8ba2\u9605",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/subscription\\.grammarly\\.com\\/api\\/v1\\/subscription$",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Grammarly/JS/JS-1/Grammarly.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "subscription.grammarly.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Flightradar24",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "Flightradar24 \u89e3\u9501Gold\nFlightradar24",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/mobile\\.flightradar24\\.com\\/mobile\\/(user-session|subscribe)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Flightradar24/JS/Flightradar24.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "mobile.flightradar24.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Notability",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "Notability\u89e3\u95012099\u5e74\nNotability",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/notability\\.com\\/(global|subscriptions)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Notability/JS/JS-1/Notability.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "notability.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Goodnotes6",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89e3\u9501\u4f1a\u5458",
+        "type": "http-response",
+        "pattern": "^https:\\/\\/isi\\.csan\\.goodnotes\\.com\\/.+\\/(receipts$|subscribers\\/?(.*?)*$)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Goodnotes6/JS/JS-1/GoodNotes6.js",
+        "code": 200,
+        "loon": 0
+      },
+      {
+        "name": "\u89e3\u9501\u4f1a\u5458",
+        "type": "http-request",
+        "pattern": "^https:\\/\\/isi\\.csan\\.goodnotes\\.com\\/.+\\/(receipts$|subscribers\\/?(.*?)*$)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Goodnotes6/JS/JS-1/GoodNotes6.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "isi.csan.goodnotes.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Forest",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u4e13\u6ce8\u68ee\u6797\u89e3\u9501Plus\nForest\u4e13\u6ce8\u68ee\u6797",
+        "type": "http-response",
+        "pattern": "^https:\\/\\/forest-api\\.upwardsware\\.com\\/user\\/users\\/\\d+\\/service-levels\\/status\\?.*$",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Forest/JS/Forest.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "forest-api.upwardsware.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Lensa",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89e3\u9501VIP\nLensa\u89e3\u9501VIP",
+        "type": "http-response",
+        "pattern": "https://appapi.neuralprisma.com/subs/v1/apple/(transactions|sync)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Lensa/JS/Lensa.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "appapi.neuralprisma.com",
+    "loon_total": 0
+  },
+  {
+    "app": "iLovePDF",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "iLovePDF\u89e3\u9501Vip\niLovePDF\u89e3\u9501Vip",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/service\\.ilovepdf\\.com\\/v\\d\\/user",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/iLovePDF/JS/JS-1/iLovePDF.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "service.ilovepdf.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Termius",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "Termius\u89e3\u9501Premium\nTermius\u89e3\u9501Premium",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/api\\.termius\\.com\\/api\\/v\\d\\/bulk\\/account\\/",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Termius/JS/Termius.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.termius.com",
+    "loon_total": 0
+  },
+  {
+    "app": "TIDAL",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "TIDAL\u89e3\u9501HiFi Plus\nTidalPlus",
+        "type": "http-request",
+        "pattern": "^https?:\\/\\/api\\.tidal\\.com\\/v1\\/(pages\\/album|(user|track|page)s\\/(\\d+)\\/(state|subscription|lyrics|onboarding|playbackinfopostpaywall))",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TIDAL/JS/TIDALHiFiPlusCrack.js",
+        "code": 200,
+        "loon": 0
+      },
+      {
+        "name": "TIDALHiFiPlusCrack",
+        "type": "http-request",
+        "pattern": "^https?:\\/\\/api\\.tidal\\.com\\/v1\\/tracks/\\d+\\/playbackinfopostpaywall.+",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TIDAL/JS/TIDALHiFiPlusCrack.js",
+        "code": 200,
+        "loon": 0
+      },
+      {
+        "name": "60\nTIDALHiFiPlusCrack",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/api\\.tidal\\.com\\/v1\\/users\\/\\d+\\/subscription.+",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TIDAL/JS/TIDALHiFiPlusCrack.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.tidal.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Deezer",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "Fi\u8ba2\u9605\nDeezerHiFiProCrack",
+        "type": "http-request",
+        "pattern": "^https?:\\/\\/media\\.deezer\\.com\\/v1\\/get_url$",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Deezer/JS/DeezerHiFiProCrack.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "media.deezer.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Craft",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "Craft\u89e3\u9501Premium\nCraft\u89e3\u9501Premium",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/(api|docs)\\.craft\\.do\\/(api\\/)?(auth\\/v\\d\\/profile|subscription\\/(receipt|teams\\/get-subscriptions))",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Craft/JS/Craft.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.craft.do",
+    "loon_total": 0
+  },
+  {
+    "app": "Unfold",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89e3\u9501\u8ba2\u9605\nUnfold",
+        "type": "http-response",
+        "pattern": "^https:\\/\\/api\\.revenuecat\\.com\\/.+\\/(receipts$|subscribers\\/.+$)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Unfold/JS/Unfold.js",
+        "code": 200,
+        "loon": 0
+      },
+      {
+        "name": "60\nUnfold",
+        "type": "http-request",
+        "pattern": "^https:\\/\\/api\\.revenuecat\\.com\\/.+\\/(receipts$|subscribers\\/.+$)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Unfold/JS/Unfold.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.revenuecat.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Prisma",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89e3\u9501VIP\nPrisma\u89e3\u9501VIP",
+        "type": "http-response",
+        "pattern": "https://api.neuralprisma.com/receipt/ios",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Prisma/JS/Prisma.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.neuralprisma.com",
+    "loon_total": 0
+  },
+  {
+    "app": "FlipaClip",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "FlipaClip\u89e3\u9501Plus\nFlipaClip\u89e3\u9501Plus",
+        "type": "http-response",
+        "pattern": "^https://api.purchasely.io/paab/user_purchases",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/FlipaClip/JS/FlipaClip.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.purchasely.io",
+    "loon_total": 0
+  },
+  {
+    "app": "ProCamera",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "ProCamera Up\u4f1a\u5458\u5e74\u5ea6\u8ba2\u9605\nProCamera",
+        "type": "http-response",
+        "pattern": "https:\\/\\/buy\\.itunes\\.apple\\.com\\/verifyReceipt",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/ProCamera/JS/JS-1/ProCamera.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "buy.itunes.apple.com",
+    "loon_total": 0
+  },
+  {
+    "app": "TouchRetouch",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "TouchRetouch",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/api.revenuecat.com\\/v1\\/receipts",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TouchRetouch/JS/TouchRetouch.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.revenuecat.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Movavi",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89c6\u9891\u56fe\u7247\u7f16\u8f91\u89e3\u9501Pro\nMovavi",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/.*\\.apphud\\.com\\/v\\d\\/(subscriptions|customers)$",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Movavi/JS/Movavi.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "*.apphud.com",
+    "loon_total": 0
+  },
+  {
+    "app": "VivaCut",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "VivaCut\u89e3\u9501\u6c38\u4e45\u8ba2\u9605\nVivaCutProCrack",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/medi\\.dxzzy321\\.top\\/api\\/rest\\/commerce\\/integrate\\/vip\\/perform$",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/VivaCut/JS/VivaCutProCrack.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "medi.dxzzy321.top",
+    "loon_total": 0
+  },
+  {
+    "app": "VN",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "VN\u89c6\u9891\u526a\u8f91\u89e3\u9501\u8ba2\u9605\nVlogNowProCrack",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/api2\\.vlognow\\.me\\/vn-pay\\/api\\/v1\\/public\\/iap\\/receipt\\/status",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/VN/JS/VlogNowProCrack.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api2.vlognow.me",
+    "loon_total": 0
+  },
+  {
+    "app": "FaceSwapper",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "FaceSwapper\u89e3\u9501Vip\nFaceSwapper\u89e3\u9501Vip",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/api-.*\\.facereplacerext\\.com\\/api\\/rest\\/commerce\\/integrate\\/vip\\/perform",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/FaceSwapper/JS/FaceSwapper.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api-*.facereplacerext.com",
+    "loon_total": 0
+  },
+  {
+    "app": "MyFitnessPal",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "MyFitnessPal\u89e3\u9501Premium\nMyFitnessPal\u89e3\u9501Premium",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/premium-api\\.myfitnesspal\\.com\\/v\\d\\/subscriptions\\/MFP\\/*",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/MyFitnessPal/JS/MyFitnessPal.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "premium-api.myfitnesspal.com",
+    "loon_total": 0
+  },
+  {
+    "app": "djay",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "djay\u89e3\u9501\u8ba2\u9605\ndjay\u89e3\u9501\u8ba2\u9605",
+        "type": "http-response",
+        "pattern": "^https:\\/\\/api\\.revenuecat\\.com\\/.+\\/(receipts$|subscribers\\/.+$)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/djay/JS/djay.js",
+        "code": 200,
+        "loon": 0
+      },
+      {
+        "name": "60\ndjay\u89e3\u9501\u8ba2\u9605",
+        "type": "http-request",
+        "pattern": "^https:\\/\\/api\\.revenuecat\\.com\\/.+\\/(receipts$|subscribers\\/.+$)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/djay/JS/djay.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.revenuecat.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Picsew",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "Picsew\u89e3\u9501\u4e13\u4e1a\u7248\nPicsewProCrack",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/buy\\.itunes\\.apple\\.com\\/verifyReceipt$",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Picsew/JS/PicsewProCrack.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "buy.itunes.apple.com",
+    "loon_total": 0
+  },
+  {
+    "app": "B612",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "B612\u89e3\u9501VIP\nB612\u89e3\u9501VIP",
+        "type": "http-response",
+        "pattern": "^https:\\/\\/user-b612-api\\.snow\\.me\\/v1\\/purchase\\/subscription\\/subscriber\\/status",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/B612/JS/B612.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "user-b612-api.snow.me",
+    "loon_total": 0
+  },
+  {
+    "app": "MWeb",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u53d1\u5e03\u89e3\u9501\u6c38\u4e45\u4f1a\u5458\nMWeb",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/buy\\.itunes\\.apple\\.com\\/verifyReceipt$",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/MWeb/JS/MWeb.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "buy.itunes.apple.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Focos",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89e3\u9501\u4f1a\u5458\u6743\u9650",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/.*oracle\\.bendingspoonsapps\\.com\\/v\\d\\/(users\\/setup|purchases\\/verify\\/apple)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Focos/JS/FocosProCrack.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "*.oracle.bendingspoonsapps.com",
+    "loon_total": 0
+  },
+  {
+    "app": "ImageX",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "AI\u56fe\u7247\u653e\u5927\u6539\u5584\u56fe\u7247\u753b\u8d28\u89e3\u9501Pro",
+        "type": "http-response",
+        "pattern": "^https:\\/\\/api\\.revenuecat\\.com\\/.+\\/(receipts$|subscribers\\/?(.*?)*$)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/ImageX/JS/ImageX.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.revenuecat.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Airbrush",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89e3\u9501Premium\nAirbrush\u89e3\u9501Premium",
+        "type": "http-response",
+        "pattern": "https://api-sub.pixocial.com/v2/user/vip_info_by_group",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Airbrush/JS/Airbrush.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api-sub.pixocial.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Endel",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "Endel\u89e3\u9501Premium\nEndel\u89e3\u9501Premium",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/api-production\\.endel\\.io\\/v\\d\\/call",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Endel/JS/Endel.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api-production.endel.io",
+    "loon_total": 0
+  },
+  {
+    "app": "Pixelmator",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89e3\u9501\u8ba2\u9605\nPixelmator",
+        "type": "http-response",
+        "pattern": "https:\\/\\/api\\.revenuecat\\.com\\/v1\\/(subscribers|receipts)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Pixelmator/JS/Pixelmator.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.revenuecat.com",
+    "loon_total": 0
+  },
+  {
+    "app": "FocosLive",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "\u89e3\u9501\u4f1a\u5458",
+        "type": "http-response",
+        "pattern": "https://focoslive.oracle.bendingspoonsapps.com/v2/(users/setup|purchases/verify/apple)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/FocosLive/JS/FocosLive.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "focoslive.oracle.bendingspoonsapps.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Audiomack",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "Audiomack\u89e3\u9501\u4f1a\u5458\u529f\u80fd\nAudiomack\u89e3\u9501\u4f1a\u5458\u529f\u80fd",
+        "type": "http-response",
+        "pattern": "https://api.revenuecat.com/v1/(receipts|subscribers)/*",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Audiomack/JS/JS-1/Audiomack.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "api.revenuecat.com",
+    "loon_total": 0
+  },
+  {
+    "app": "Nicegram",
+    "status": "OK",
+    "entries": [
+      {
+        "name": "Nicegram\u4f1a\u5458\u89e3\u9501\nNicegram\u4f1a\u5458\u89e3\u9501",
+        "type": "http-response",
+        "pattern": "^https?:\\/\\/nicegram\\.cloud\\/api\\/v\\d+\\/(telegram\\/auth|att\\/scroll-to-earn\\/(?:config|ads-list|user-info)|airdrop\\/task-list|ai-assistant\\/list|user\\/info|unblock-feature)",
+        "script_path": "https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Nicegram/JS/Nicegram.js",
+        "code": 200,
+        "loon": 0
+      }
+    ],
+    "hosts": "nicegram.cloud",
+    "loon_total": 0
+  }
+]

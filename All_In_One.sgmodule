@@ -145,5 +145,80 @@ CapCutPro = type=http-response,pattern=^https?:\/\/(api|edit)\.(capcut|jianying)
 TinderMeta = type=http-response,pattern=^https:\/\/api\.gotinder\.com\/v2\/meta(\?.*)?$,requires-body=1,timeout=10,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Tinder/tinder-adblock.js
 TinderProfile = type=http-response,pattern=^https:\/\/api\.gotinder\.com\/v2\/profile\?include=.*(feature_access|paywalls|purchase),requires-body=1,timeout=10,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Tinder/tinder-adblock.js
 
+#Grammarly (BOBOLAOSHIV587)
+Grammarly = type=http-response,pattern=^https?:\/\/subscription\.grammarly\.com\/api\/v1\/subscription$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Grammarly/JS/JS-1/Grammarly.js
+
+#Flightradar24 (BOBOLAOSHIV587)
+Flightradar24 = type=http-response,pattern=^https?:\/\/mobile\.flightradar24\.com\/mobile\/(user-session|subscribe),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Flightradar24/JS/Flightradar24.js
+
+#Notability (BOBOLAOSHIV587)
+Notability = type=http-response,pattern=^https?:\/\/notability\.com\/(global|subscriptions),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Notability/JS/JS-1/Notability.js
+
+#Goodnotes6 (BOBOLAOSHIV587)
+Goodnotes6 = type=http-response,pattern=^https:\/\/isi\.csan\.goodnotes\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Goodnotes6/JS/JS-1/GoodNotes6.js
+Goodnotes6_1 = type=http-request,pattern=^https:\/\/isi\.csan\.goodnotes\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Goodnotes6/JS/JS-1/GoodNotes6.js
+
+#Forest (BOBOLAOSHIV587)
+Forest = type=http-response,pattern=^https:\/\/forest-api\.upwardsware\.com\/user\/users\/\d+\/service-levels\/status\?.*$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Forest/JS/Forest.js
+
+#Lensa (BOBOLAOSHIV587)
+Lensa = type=http-response,pattern=https://appapi.neuralprisma.com/subs/v1/apple/(transactions|sync),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Lensa/JS/Lensa.js
+
+#iLovePDF (BOBOLAOSHIV587)
+iLovePDF = type=http-response,pattern=^https?:\/\/service\.ilovepdf\.com\/v\d\/user,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/iLovePDF/JS/JS-1/iLovePDF.js
+
+#Termius (BOBOLAOSHIV587)
+Termius = type=http-response,pattern=^https?:\/\/api\.termius\.com\/api\/v\d\/bulk\/account\/,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Termius/JS/Termius.js
+
+#TIDAL (BOBOLAOSHIV587)
+TIDAL = type=http-request,pattern=^https?:\/\/api\.tidal\.com\/v1\/(pages\/album|(user|track|page)s\/(\d+)\/(state|subscription|lyrics|onboarding|playbackinfopostpaywall)),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TIDAL/JS/TIDALHiFiPlusCrack.js
+TIDAL_1 = type=http-request,pattern=^https?:\/\/api\.tidal\.com\/v1\/tracks/\d+\/playbackinfopostpaywall.+,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TIDAL/JS/TIDALHiFiPlusCrack.js
+TIDAL_2 = type=http-response,pattern=^https?:\/\/api\.tidal\.com\/v1\/users\/\d+\/subscription.+,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TIDAL/JS/TIDALHiFiPlusCrack.js
+
+#Deezer (BOBOLAOSHIV587)
+Deezer = type=http-request,pattern=^https?:\/\/media\.deezer\.com\/v1\/get_url$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Deezer/JS/DeezerHiFiProCrack.js
+
+#Craft (BOBOLAOSHIV587)
+Craft = type=http-response,pattern=^https?:\/\/(api|docs)\.craft\.do\/(api\/)?(auth\/v\d\/profile|subscription\/(receipt|teams\/get-subscriptions)),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Craft/JS/Craft.js
+
+#Prisma (BOBOLAOSHIV587)
+Prisma = type=http-response,pattern=https://api.neuralprisma.com/receipt/ios,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Prisma/JS/Prisma.js
+
+#FlipaClip (BOBOLAOSHIV587)
+FlipaClip = type=http-response,pattern=^https://api.purchasely.io/paab/user_purchases,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/FlipaClip/JS/FlipaClip.js
+
+#Movavi (BOBOLAOSHIV587)
+Movavi = type=http-response,pattern=^https?:\/\/.*\.apphud\.com\/v\d\/(subscriptions|customers)$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Movavi/JS/Movavi.js
+
+#VivaCut (BOBOLAOSHIV587)
+VivaCut = type=http-response,pattern=^https?:\/\/medi\.dxzzy321\.top\/api\/rest\/commerce\/integrate\/vip\/perform$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/VivaCut/JS/VivaCutProCrack.js
+
+#VN (BOBOLAOSHIV587)
+VN = type=http-response,pattern=^https?:\/\/api2\.vlognow\.me\/vn-pay\/api\/v1\/public\/iap\/receipt\/status,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/VN/JS/VlogNowProCrack.js
+
+#FaceSwapper (BOBOLAOSHIV587)
+FaceSwapper = type=http-response,pattern=^https?:\/\/api-.*\.facereplacerext\.com\/api\/rest\/commerce\/integrate\/vip\/perform,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/FaceSwapper/JS/FaceSwapper.js
+
+#MyFitnessPal (BOBOLAOSHIV587)
+MyFitnessPal = type=http-response,pattern=^https?:\/\/premium-api\.myfitnesspal\.com\/v\d\/subscriptions\/MFP\/*,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/MyFitnessPal/JS/MyFitnessPal.js
+
+#B612 (BOBOLAOSHIV587)
+B612 = type=http-response,pattern=^https:\/\/user-b612-api\.snow\.me\/v1\/purchase\/subscription\/subscriber\/status,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/B612/JS/B612.js
+
+#Focos (BOBOLAOSHIV587)
+Focos = type=http-response,pattern=^https?:\/\/.*oracle\.bendingspoonsapps\.com\/v\d\/(users\/setup|purchases\/verify\/apple),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Focos/JS/FocosProCrack.js
+
+#Airbrush (BOBOLAOSHIV587)
+Airbrush = type=http-response,pattern=https://api-sub.pixocial.com/v2/user/vip_info_by_group,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Airbrush/JS/Airbrush.js
+
+#Endel (BOBOLAOSHIV587)
+Endel = type=http-response,pattern=^https?:\/\/api-production\.endel\.io\/v\d\/call,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Endel/JS/Endel.js
+
+#FocosLive (BOBOLAOSHIV587)
+FocosLive = type=http-response,pattern=https://focoslive.oracle.bendingspoonsapps.com/v2/(users/setup|purchases/verify/apple),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/FocosLive/JS/FocosLive.js
+
+#Nicegram (BOBOLAOSHIV587)
+Nicegram = type=http-response,pattern=^https?:\/\/nicegram\.cloud\/api\/v\d+\/(telegram\/auth|att\/scroll-to-earn\/(?:config|ads-list|user-info)|airdrop\/task-list|ai-assistant\/list|user\/info|unblock-feature),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Nicegram/JS/Nicegram.js
+
 [MITM]
-hostname = %APPEND%, *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, s.youtube.com, -redirector*.googlevideo.com, sub.store, api.revenuecat.com, api-mobile.soundcloud.com, graph.soundcloud.com, api.picsart.com, us-central1-alight-creative.cloudfunctions.net, api-sub.meitu.com, photos.adobe.io, ap*.intsig.net, api-account.kinemasters.com, api.mr.pixocial.com, newbeee-api.beautyplus.com, user-snow-api.snow.me, *.duolingo.com, spclient.wg.spotify.com, *spclient.spotify.com, api.capcut.com, edit.capcut.com, *.jianying.com, api.gotinder.com, *.camera360.com
+hostname = %APPEND%, *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, s.youtube.com, -redirector*.googlevideo.com, sub.store, api.revenuecat.com, api-mobile.soundcloud.com, graph.soundcloud.com, api.picsart.com, us-central1-alight-creative.cloudfunctions.net, api-sub.meitu.com, photos.adobe.io, ap*.intsig.net, api-account.kinemasters.com, api.mr.pixocial.com, newbeee-api.beautyplus.com, user-snow-api.snow.me, *.duolingo.com, spclient.wg.spotify.com, *spclient.spotify.com, api.capcut.com, edit.capcut.com, *.jianying.com, api.gotinder.com, *.camera360.com, *.apphud.com, *.oracle.bendingspoonsapps.com, api-*.facereplacerext.com, api-production.endel.io, api-sub.pixocial.com, api.craft.do, api.neuralprisma.com, api.purchasely.io, api.termius.com, api.tidal.com, api2.vlognow.me, appapi.neuralprisma.com, focoslive.oracle.bendingspoonsapps.com, forest-api.upwardsware.com, isi.csan.goodnotes.com, medi.dxzzy321.top, media.deezer.com, mobile.flightradar24.com, nicegram.cloud, notability.com, premium-api.myfitnesspal.com, service.ilovepdf.com, subscription.grammarly.com, user-b612-api.snow.me

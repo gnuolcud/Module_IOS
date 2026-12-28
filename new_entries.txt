@@ -1,0 +1,135 @@
+
+#Grammarly (BOBOLAOSHIV587)
+解锁Grammarly高级订阅
+Grammarly高级订阅 = type=http-response,pattern=^https?:\/\/subscription\.grammarly\.com\/api\/v1\/subscription$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Grammarly/JS/JS-1/Grammarly.js
+
+#Flightradar24 (BOBOLAOSHIV587)
+Flightradar24 解锁Gold
+Flightradar24 = type=http-response,pattern=^https?:\/\/mobile\.flightradar24\.com\/mobile\/(user-session|subscribe),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Flightradar24/JS/Flightradar24.js
+
+#Notability (BOBOLAOSHIV587)
+Notability解锁2099年
+Notability = type=http-response,pattern=^https?:\/\/notability\.com\/(global|subscriptions),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Notability/JS/JS-1/Notability.js
+
+#Goodnotes6 (BOBOLAOSHIV587)
+解锁会员 = type=http-response,pattern=^https:\/\/isi\.csan\.goodnotes\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Goodnotes6/JS/JS-1/GoodNotes6.js
+解锁会员 = type=http-request,pattern=^https:\/\/isi\.csan\.goodnotes\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Goodnotes6/JS/JS-1/GoodNotes6.js
+
+#Forest (BOBOLAOSHIV587)
+专注森林解锁Plus
+Forest专注森林 = type=http-response,pattern=^https:\/\/forest-api\.upwardsware\.com\/user\/users\/\d+\/service-levels\/status\?.*$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Forest/JS/Forest.js
+
+#Lensa (BOBOLAOSHIV587)
+解锁VIP
+Lensa解锁VIP = type=http-response,pattern=https://appapi.neuralprisma.com/subs/v1/apple/(transactions|sync),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Lensa/JS/Lensa.js
+
+#iLovePDF (BOBOLAOSHIV587)
+iLovePDF解锁Vip
+iLovePDF解锁Vip = type=http-response,pattern=^https?:\/\/service\.ilovepdf\.com\/v\d\/user,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/iLovePDF/JS/JS-1/iLovePDF.js
+
+#Termius (BOBOLAOSHIV587)
+Termius解锁Premium
+Termius解锁Premium = type=http-response,pattern=^https?:\/\/api\.termius\.com\/api\/v\d\/bulk\/account\/,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Termius/JS/Termius.js
+
+#TIDAL (BOBOLAOSHIV587)
+TIDAL解锁HiFi Plus
+TidalPlus = type=http-request,pattern=^https?:\/\/api\.tidal\.com\/v1\/(pages\/album|(user|track|page)s\/(\d+)\/(state|subscription|lyrics|onboarding|playbackinfopostpaywall)),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TIDAL/JS/TIDALHiFiPlusCrack.js
+TIDALHiFiPlusCrack = type=http-request,pattern=^https?:\/\/api\.tidal\.com\/v1\/tracks/\d+\/playbackinfopostpaywall.+,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TIDAL/JS/TIDALHiFiPlusCrack.js
+60
+TIDALHiFiPlusCrack = type=http-response,pattern=^https?:\/\/api\.tidal\.com\/v1\/users\/\d+\/subscription.+,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TIDAL/JS/TIDALHiFiPlusCrack.js
+
+#Deezer (BOBOLAOSHIV587)
+Fi订阅
+DeezerHiFiProCrack = type=http-request,pattern=^https?:\/\/media\.deezer\.com\/v1\/get_url$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Deezer/JS/DeezerHiFiProCrack.js
+
+#Craft (BOBOLAOSHIV587)
+Craft解锁Premium
+Craft解锁Premium = type=http-response,pattern=^https?:\/\/(api|docs)\.craft\.do\/(api\/)?(auth\/v\d\/profile|subscription\/(receipt|teams\/get-subscriptions)),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Craft/JS/Craft.js
+
+#Unfold (BOBOLAOSHIV587)
+解锁订阅
+Unfold = type=http-response,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/.+$),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Unfold/JS/Unfold.js
+60
+Unfold = type=http-request,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/.+$),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Unfold/JS/Unfold.js
+
+#Prisma (BOBOLAOSHIV587)
+解锁VIP
+Prisma解锁VIP = type=http-response,pattern=https://api.neuralprisma.com/receipt/ios,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Prisma/JS/Prisma.js
+
+#FlipaClip (BOBOLAOSHIV587)
+FlipaClip解锁Plus
+FlipaClip解锁Plus = type=http-response,pattern=^https://api.purchasely.io/paab/user_purchases,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/FlipaClip/JS/FlipaClip.js
+
+#ProCamera (BOBOLAOSHIV587)
+ProCamera Up会员年度订阅
+ProCamera = type=http-response,pattern=https:\/\/buy\.itunes\.apple\.com\/verifyReceipt,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/ProCamera/JS/JS-1/ProCamera.js
+
+#TouchRetouch (BOBOLAOSHIV587)
+TouchRetouch = type=http-response,pattern=^https?:\/\/api.revenuecat.com\/v1\/receipts,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/TouchRetouch/JS/TouchRetouch.js
+
+#Movavi (BOBOLAOSHIV587)
+视频图片编辑解锁Pro
+Movavi = type=http-response,pattern=^https?:\/\/.*\.apphud\.com\/v\d\/(subscriptions|customers)$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Movavi/JS/Movavi.js
+
+#VivaCut (BOBOLAOSHIV587)
+VivaCut解锁永久订阅
+VivaCutProCrack = type=http-response,pattern=^https?:\/\/medi\.dxzzy321\.top\/api\/rest\/commerce\/integrate\/vip\/perform$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/VivaCut/JS/VivaCutProCrack.js
+
+#VN (BOBOLAOSHIV587)
+VN视频剪辑解锁订阅
+VlogNowProCrack = type=http-response,pattern=^https?:\/\/api2\.vlognow\.me\/vn-pay\/api\/v1\/public\/iap\/receipt\/status,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/VN/JS/VlogNowProCrack.js
+
+#FaceSwapper (BOBOLAOSHIV587)
+FaceSwapper解锁Vip
+FaceSwapper解锁Vip = type=http-response,pattern=^https?:\/\/api-.*\.facereplacerext\.com\/api\/rest\/commerce\/integrate\/vip\/perform,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/FaceSwapper/JS/FaceSwapper.js
+
+#MyFitnessPal (BOBOLAOSHIV587)
+MyFitnessPal解锁Premium
+MyFitnessPal解锁Premium = type=http-response,pattern=^https?:\/\/premium-api\.myfitnesspal\.com\/v\d\/subscriptions\/MFP\/*,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/MyFitnessPal/JS/MyFitnessPal.js
+
+#djay (BOBOLAOSHIV587)
+djay解锁订阅
+djay解锁订阅 = type=http-response,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/.+$),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/djay/JS/djay.js
+60
+djay解锁订阅 = type=http-request,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/.+$),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/djay/JS/djay.js
+
+#Picsew (BOBOLAOSHIV587)
+Picsew解锁专业版
+PicsewProCrack = type=http-response,pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Picsew/JS/PicsewProCrack.js
+
+#B612 (BOBOLAOSHIV587)
+B612解锁VIP
+B612解锁VIP = type=http-response,pattern=^https:\/\/user-b612-api\.snow\.me\/v1\/purchase\/subscription\/subscriber\/status,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/B612/JS/B612.js
+
+#MWeb (BOBOLAOSHIV587)
+发布解锁永久会员
+MWeb = type=http-response,pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/MWeb/JS/MWeb.js
+
+#Focos (BOBOLAOSHIV587)
+解锁会员权限 = type=http-response,pattern=^https?:\/\/.*oracle\.bendingspoonsapps\.com\/v\d\/(users\/setup|purchases\/verify\/apple),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Focos/JS/FocosProCrack.js
+
+#ImageX (BOBOLAOSHIV587)
+AI图片放大改善图片画质解锁Pro = type=http-response,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/?(.*?)*$),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/ImageX/JS/ImageX.js
+
+#Airbrush (BOBOLAOSHIV587)
+解锁Premium
+Airbrush解锁Premium = type=http-response,pattern=https://api-sub.pixocial.com/v2/user/vip_info_by_group,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Airbrush/JS/Airbrush.js
+
+#Endel (BOBOLAOSHIV587)
+Endel解锁Premium
+Endel解锁Premium = type=http-response,pattern=^https?:\/\/api-production\.endel\.io\/v\d\/call,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Endel/JS/Endel.js
+
+#Pixelmator (BOBOLAOSHIV587)
+解锁订阅
+Pixelmator = type=http-response,pattern=https:\/\/api\.revenuecat\.com\/v1\/(subscribers|receipts),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Pixelmator/JS/Pixelmator.js
+
+#FocosLive (BOBOLAOSHIV587)
+解锁会员 = type=http-response,pattern=https://focoslive.oracle.bendingspoonsapps.com/v2/(users/setup|purchases/verify/apple),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/FocosLive/JS/FocosLive.js
+
+#Audiomack (BOBOLAOSHIV587)
+Audiomack解锁会员功能
+Audiomack解锁会员功能 = type=http-response,pattern=https://api.revenuecat.com/v1/(receipts|subscribers)/*,requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Audiomack/JS/JS-1/Audiomack.js
+
+#Nicegram (BOBOLAOSHIV587)
+Nicegram会员解锁
+Nicegram会员解锁 = type=http-response,pattern=^https?:\/\/nicegram\.cloud\/api\/v\d+\/(telegram\/auth|att\/scroll-to-earn\/(?:config|ads-list|user-info)|airdrop\/task-list|ai-assistant\/list|user\/info|unblock-feature),requires-body=1,max-size=0,timeout=60,script-path=https://raw.githubusercontent.com/BOBOLAOSHIV587/Rules/main/JS/Nicegram/JS/Nicegram.js
