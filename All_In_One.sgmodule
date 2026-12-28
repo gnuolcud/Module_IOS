@@ -8,6 +8,33 @@ AND,((DOMAIN,youtubei.googleapis.com),(PROTOCOL,UDP)),REJECT
 DOMAIN,aet.spotify.com,REJECT
 AND,((DOMAIN-SUFFIX,spotify.com),(PROTOCOL,UDP)),REJECT
 
+# Ad Network chặn tổng (áp dụng mọi app — nguồn: devchristian1337 Badoo.lpx)
+DOMAIN-SUFFIX,googleads.g.doubleclick.net,REJECT
+DOMAIN-SUFFIX,pubads.g.doubleclick.net,REJECT
+DOMAIN-SUFFIX,securepubads.g.doubleclick.net,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+DOMAIN-SUFFIX,googleadservices.com,REJECT
+DOMAIN,imasdk.googleapis.com,REJECT
+DOMAIN,an.facebook.com,REJECT
+DOMAIN-SUFFIX,amazon-adsystem.com,REJECT
+DOMAIN-SUFFIX,applovin.com,REJECT
+DOMAIN-SUFFIX,applvn.com,REJECT
+DOMAIN-SUFFIX,supersonicads.com,REJECT
+DOMAIN-SUFFIX,ironsrc.mobi,REJECT
+DOMAIN-SUFFIX,unityads.unity3d.com,REJECT
+DOMAIN-SUFFIX,vungle.com,REJECT
+DOMAIN-SUFFIX,inmobi.com,REJECT
+DOMAIN-SUFFIX,rayjump.com,REJECT
+DOMAIN-SUFFIX,mintegral.com,REJECT
+DOMAIN-SUFFIX,pangle.io,REJECT
+DOMAIN-SUFFIX,smaato.net,REJECT
+DOMAIN-SUFFIX,pubmatic.com,REJECT
+DOMAIN-SUFFIX,openx.net,REJECT
+DOMAIN-SUFFIX,adnxs.com,REJECT
+DOMAIN-SUFFIX,rubiconproject.com,REJECT
+DOMAIN-SUFFIX,criteo.com,REJECT
+DOMAIN-SUFFIX,adcolony.com,REJECT
+
 [Header Rewrite]
 ^https?://api.revenuecat.com/.+/(receipts$|subscribers/?(.*?)*$) header-del x-revenuecat-etag
 ^https?://api.revenuecat.com/.+/(receipts$|subscribers/?(.*?)*$) header-del X-RevenueCat-ETag
@@ -57,7 +84,7 @@ spotify-proto-ev3-cfg = type=http-response,pattern=^https:\/\/(?:spclient\.wg|[\
 #Spotify AdBlock (devchristian1337, 10/2026 — chặn quảng cáo hình, giữ nguyên mở Premium ở trên)
 spot-gabo = type=http-request,pattern=^https:\/\/(.*-spclient\.spotify\.com(:443)?|spclient\.wg\.spotify\.com)\/gabo-receiver-service,requires-body=1,binary-body-mode=1,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-gabo.js
 spot-nosearch = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/browsita\/v.\/browse,requires-body=1,binary-body-mode=1,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-NoSearchAd.js
-spot-nohome = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/casita\/v.\/home\/,requires-body=1,binary-body-mode=1,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-NoHomeAd.js
+spot-nohome = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/casita\/v.\/home\/,requires-body=1,binary-body-mode=1,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-NoHomeAd.js,argument=true
 spot-noscroll = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/scrollsita\/v.\/scroll\/spotify,requires-body=1,binary-body-mode=1,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-NoScrollAd.js
 
 #SoundCloud (devchristian1337 01/11/2026 — Go+ unlock + ẩn upsells)
@@ -108,5 +135,12 @@ AlightMotion = type=http-response,pattern=^https:\/\/us-central1-alight-creative
 #NhacCuaTui
 NhacCuaTui = type=http-response,pattern=^https:\/\/graph\.nhaccuatui\.com\/v\d\/user\/info,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/nhaccuatui.js
 
+#CapCut Pro (andanh447 — unlock VIP + Team Pro + 10TB Cloud)
+CapCutPro = type=http-response,pattern=^https?:\/\/(api|edit)\.(capcut|jianying)\.com\/.*(user\/profile|vip\/info|config).*$,requires-body=1,max-size=0,script-path=https://cdn.jsdelivr.net/gh/andanh447/locketgold_tool@main/capcutHT.js
+
+#Tinder AdBlock (devchristian1337 01/11/2026 — ẩn ads + Gold/Platinum upsells)
+TinderMeta = type=http-response,pattern=^https:\/\/api\.gotinder\.com\/v2\/meta(\?.*)?$,requires-body=1,timeout=10,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Tinder/tinder-adblock.js
+TinderProfile = type=http-response,pattern=^https:\/\/api\.gotinder\.com\/v2\/profile\?include=.*(feature_access|paywalls|purchase),requires-body=1,timeout=10,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Tinder/tinder-adblock.js
+
 [MITM]
-hostname = %APPEND%, *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, s.youtube.com, -redirector*.googlevideo.com, premium*.truecaller.com, sub.store, api.revenuecat.com, api-mobile.soundcloud.com, graph.soundcloud.com, api.picsart.com, us-central1-alight-creative.cloudfunctions.net, api-sub.meitu.com, photos.adobe.io, ap*.intsig.net, api-account.kinemasters.com, api.mr.pixocial.com, newbeee-api.beautyplus.com, user-snow-api.snow.me, h5.xiuxiu.meitu.com, api.xiuxiu.meitu.com, graph.nhaccuatui.com, *.duolingo.com, spclient.wg.spotify.com, *spclient.spotify.com
+hostname = %APPEND%, *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, s.youtube.com, -redirector*.googlevideo.com, premium*.truecaller.com, sub.store, api.revenuecat.com, api-mobile.soundcloud.com, graph.soundcloud.com, api.picsart.com, us-central1-alight-creative.cloudfunctions.net, api-sub.meitu.com, photos.adobe.io, ap*.intsig.net, api-account.kinemasters.com, api.mr.pixocial.com, newbeee-api.beautyplus.com, user-snow-api.snow.me, h5.xiuxiu.meitu.com, api.xiuxiu.meitu.com, graph.nhaccuatui.com, *.duolingo.com, spclient.wg.spotify.com, *spclient.spotify.com, api.capcut.com, edit.capcut.com, *.jianying.com, api.gotinder.com
