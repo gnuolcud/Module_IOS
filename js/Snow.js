@@ -4,7 +4,8 @@ const times = Date.now();
 
 const list = {
   "iphoneapp.epik": { id: "com.snowcorp.epik.subscribe.plan.oneyear" },  //Epik-AI Chỉnh sửa ảnh và video
-  "iphoneapp.snow": { id: "com.campmobile.snow.subscribe.oneyear" }  //SNOW-AI ảnh chụp
+  "iphoneapp.snow": { id: "com.campmobile.snow.subscribe.oneyear" },  //SNOW-AI ảnh chụp
+  "iphoneapp.soda": { id: "com.snowcorp.soda.subscribe.oneyear" }  //SODA-Camera & beauty editor
 };
 
 for (const key of Object.keys(list)) {

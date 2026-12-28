@@ -104,11 +104,11 @@ Lightroom = type=http-response,pattern=^https:\/\/photos\.adobe\.io\/v\d\/accoun
 #Duolingo
 Duolingo = type=http-response,pattern=^https:\/\/.*\.duolingo\.com\/.*\/users\/.*,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/Duolingo.js
 
-#SNOW & EPIK
+#SNOW, EPIK & SODA (Snowcorp — UA detection cho cả 3 app)
 Snow = type=http-response,pattern=^https?:\/\/user-snow-api\.snow\.me\/v\d\/purchase\/subscription\/subscriber\/status,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/Snow.js,requires-body=true,max-size=-1,timeout=60
 
-#Meitu XiuXiu
-Meitu = type=http-response,pattern=^https?:\/\/(h5|api)\.xiuxiu\.meitu\.com\/v\d\/(h\d\/vip|vip|user)\/,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/MeiTuXiuXiu.js
+#Meitu XiuXiu (XOÁ — API /v2/vip/ trả 404, script obfuscate 2022 cho v9.3.80)
+#Meitu = type=http-response,pattern=^https?:\/\/(h5|api)\.xiuxiu\.meitu\.com\/v\d\/(h\d\/vip|vip|user)\/,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/MeiTuXiuXiu.js
 
 #PicsArt
 PicsArt = type=http-request,pattern=^https:\/\/api\.picsart\.com\/gw-v2\/shop\/subscription\/apple\/purchases,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/PicsArt.js,requires-body=true,timeout=60
@@ -117,8 +117,8 @@ PicsArtStorages = type=http-response,pattern=^https:\/\/api\.picsart\.com\/gw-v2
 #Wink
 Wink = type=http-response,pattern=^https?:\/\/api-sub\.meitu\.com\/v2\/user\/vip_info_by_group\.json,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/WinkVipCrack.js
 
-#Truecaller
-Truecaller = type=http-response,pattern=^https://premium-(.+)\.truecaller\.com/v\d/(subscriptions|products\/apple),requires-body=1,max-size=0,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/TrueCaller.js
+#Truecaller (XOÁ — domain premium*.truecaller.com không resolve, TrueCaller đã đổi hạ tầng)
+#Truecaller = type=http-response,pattern=^https://premium-(.+)\.truecaller\.com/v\d/(subscriptions|products\/apple),requires-body=1,max-size=0,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/TrueCaller.js
 
 #Kinemaster
 Kinemaster = type=http-response,pattern=^https:\/\/api-account\.kinemasters\.com\/v\d\/user\/subscribe$,requires-body=1,max-size=0,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/Kinemaster.js
@@ -132,8 +132,11 @@ BeautyPlus = type=http-response,pattern=https:\/\/(api\.mr\.pixocial\.com\/v1\/m
 #Alight Motion
 AlightMotion = type=http-response,pattern=^https:\/\/us-central1-alight-creative\.cloudfunctions\.net\/getAccountStatusAndLicenses,requires-body=true,max-size=131072,timeout=10,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/AlightMotion.js
 
-#NhacCuaTui
-NhacCuaTui = type=http-response,pattern=^https:\/\/graph\.nhaccuatui\.com\/v\d\/user\/info,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/nhaccuatui.js
+#NhacCuaTui (XOÁ — HTTPS connection fails, script 3 dòng 2025)
+#NhacCuaTui = type=http-response,pattern=^https:\/\/graph\.nhaccuatui\.com\/v\d\/user\/info,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/nhaccuatui.js
+
+#Camera360 (unlock Premium — gnuolcud, 08/2026)
+Camera360 = type=http-response,pattern=^https?:\/\/.*\.camera360\.com\/(api\/(order\/purchase|iap\/check-receipt)|v\d\/operational-positions),requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/Camera360.js
 
 #CapCut Pro (andanh447 — unlock VIP + Team Pro + 10TB Cloud)
 CapCutPro = type=http-response,pattern=^https?:\/\/(api|edit)\.(capcut|jianying)\.com\/.*(user\/profile|vip\/info|config).*$,requires-body=1,max-size=0,script-path=https://cdn.jsdelivr.net/gh/andanh447/locketgold_tool@main/capcutHT.js
@@ -143,4 +146,4 @@ TinderMeta = type=http-response,pattern=^https:\/\/api\.gotinder\.com\/v2\/meta(
 TinderProfile = type=http-response,pattern=^https:\/\/api\.gotinder\.com\/v2\/profile\?include=.*(feature_access|paywalls|purchase),requires-body=1,timeout=10,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Tinder/tinder-adblock.js
 
 [MITM]
-hostname = %APPEND%, *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, s.youtube.com, -redirector*.googlevideo.com, premium*.truecaller.com, sub.store, api.revenuecat.com, api-mobile.soundcloud.com, graph.soundcloud.com, api.picsart.com, us-central1-alight-creative.cloudfunctions.net, api-sub.meitu.com, photos.adobe.io, ap*.intsig.net, api-account.kinemasters.com, api.mr.pixocial.com, newbeee-api.beautyplus.com, user-snow-api.snow.me, h5.xiuxiu.meitu.com, api.xiuxiu.meitu.com, graph.nhaccuatui.com, *.duolingo.com, spclient.wg.spotify.com, *spclient.spotify.com, api.capcut.com, edit.capcut.com, *.jianying.com, api.gotinder.com
+hostname = %APPEND%, *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, s.youtube.com, -redirector*.googlevideo.com, sub.store, api.revenuecat.com, api-mobile.soundcloud.com, graph.soundcloud.com, api.picsart.com, us-central1-alight-creative.cloudfunctions.net, api-sub.meitu.com, photos.adobe.io, ap*.intsig.net, api-account.kinemasters.com, api.mr.pixocial.com, newbeee-api.beautyplus.com, user-snow-api.snow.me, *.duolingo.com, spclient.wg.spotify.com, *spclient.spotify.com, api.capcut.com, edit.capcut.com, *.jianying.com, api.gotinder.com, *.camera360.com
