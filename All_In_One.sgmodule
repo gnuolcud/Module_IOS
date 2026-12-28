@@ -38,71 +38,71 @@ Sub-Store Simple = type=http-request,pattern=^https?:\/\/sub\.store,script-path=
 Sub-Store Sync = type=cron,cronexp=0 0 * * *,wake-system=1,timeout=120,script-path=https://github.com/sub-store-org/Sub-Store/releases/latest/download/cron-sync-artifacts.min.js
 
 #YouTube
-youtube.request = type=http-request,pattern=^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(browse|next|player|reel\/reel_watch_sequence|get_watch),requires-body=1,max-size=-1,binary-body-mode=1,engine=jsc,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/youtube.response.js
-youtube.response = type=http-response,pattern=^https:\/\/youtubei\.googleapis\.com\/(youtubei\/v1\/(browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|get_watch|log_event|config))(\?(.*))?$,requires-body=1,max-size=-1,binary-body-mode=1,engine=jsc,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/youtube.response.js,argument="{"lyricLang":"vi","captionLang":"vi","blockUpload":true,"blockImmersive":true,"debug":false}"
+youtube.request = type=http-request,pattern=^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(browse|next|player|reel\/reel_watch_sequence|get_watch),requires-body=1,max-size=-1,binary-body-mode=1,engine=jsc,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/youtube.response.js
+youtube.response = type=http-response,pattern=^https:\/\/youtubei\.googleapis\.com\/(youtubei\/v1\/(browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|get_watch|log_event|config))(\?(.*))?$,requires-body=1,max-size=-1,binary-body-mode=1,engine=jsc,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/youtube.response.js,argument="{"lyricLang":"vi","captionLang":"vi","blockUpload":true,"blockImmersive":true,"debug":false}"
 
 #Spotify
-spotify-json = type=http-request,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(artistview\/v1\/artist|album-entity-view\/v2\/album)\/,requires-body=0,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/spotify-json.js
+spotify-json = type=http-request,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(artistview\/v1\/artist|album-entity-view\/v2\/album)\/,requires-body=0,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/spotify-json.js
 # ev3 = allow-list (thay toàn bộ config bằng bản Premium cứng, không lọt flag mới)
 # eevee = deny-list (chỉ tắt flag theo tên, Spotify thêm flag = lọt). Giữ dự phòng.
-spotify-proto-ev3 = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(\?.*)?$,requires-body=1,binary-body-mode=1,max-size=0,timeout=10,script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-proto-ev3.js
+spotify-proto-ev3 = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(\?.*)?$,requires-body=1,binary-body-mode=1,max-size=0,timeout=10,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-proto-ev3.js
 # Spotify 9.1.98+: vá endpoint config/attributes mới (cùng script ev3) — thiếu dòng này là lý do app bản mới mất Premium
-spotify-proto-ev3-cfg = type=http-response,pattern=^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$,requires-body=1,binary-body-mode=1,max-size=0,timeout=10,script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-proto-ev3.js
-#EEVEE spotify-proto-eevee = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(\?.*)?$,requires-body=1,binary-body-mode=1,max-size=0,timeout=10,script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-proto-eevee.js
-#OLD spotify-proto = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)$,requires-body=1,binary-body-mode=1,max-size=0,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/spotify-proto.js,script-update-interval=0
+spotify-proto-ev3-cfg = type=http-response,pattern=^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$,requires-body=1,binary-body-mode=1,max-size=0,timeout=10,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-proto-ev3.js
+#EEVEE spotify-proto-eevee = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(\?.*)?$,requires-body=1,binary-body-mode=1,max-size=0,timeout=10,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-proto-eevee.js
+#OLD spotify-proto = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)$,requires-body=1,binary-body-mode=1,max-size=0,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/spotify-proto.js,script-update-interval=0
 
 #Spotify AdBlock (devchristian1337, 10/2026 — chặn quảng cáo hình, giữ nguyên mở Premium ở trên)
-spot-gabo = type=http-request,pattern=^https:\/\/(.*-spclient\.spotify\.com(:443)?|spclient\.wg\.spotify\.com)\/gabo-receiver-service,requires-body=1,binary-body-mode=1,script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-gabo.js
-spot-nosearch = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/browsita\/v.\/browse,requires-body=1,binary-body-mode=1,script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-NoSearchAd.js
-spot-nohome = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/casita\/v.\/home\/,requires-body=1,binary-body-mode=1,script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-NoHomeAd.js
-spot-noscroll = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/scrollsita\/v.\/scroll\/spotify,requires-body=1,binary-body-mode=1,script-path=https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Scripts/Spotify/spot-NoScrollAd.js
+spot-gabo = type=http-request,pattern=^https:\/\/(.*-spclient\.spotify\.com(:443)?|spclient\.wg\.spotify\.com)\/gabo-receiver-service,requires-body=1,binary-body-mode=1,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-gabo.js
+spot-nosearch = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/browsita\/v.\/browse,requires-body=1,binary-body-mode=1,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-NoSearchAd.js
+spot-nohome = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/casita\/v.\/home\/,requires-body=1,binary-body-mode=1,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-NoHomeAd.js
+spot-noscroll = type=http-response,pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/scrollsita\/v.\/scroll\/spotify,requires-body=1,binary-body-mode=1,script-path=https://cdn.jsdelivr.net/gh/devchristian1337/loon-plugins@main/Scripts/Spotify/spot-NoScrollAd.js
 
 #SoundCloud
-SoundCloudGo+ = type=http-response,pattern=https://api-mobile.soundcloud.com/configuration/ios,requires-body=1,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/SoundCloudGoPlus.js
+SoundCloudGo+ = type=http-response,pattern=https://api-mobile.soundcloud.com/configuration/ios,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/SoundCloudGoPlus.js
 
 #Locket Gold
-revenuecat = type=http-response,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/[^/]+$),requires-body=true,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/Locket_Gold.js
-deleteHeader = type=http-request,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers),script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/deleteHeader.js,timeout=60
+revenuecat = type=http-response,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/[^/]+$),requires-body=true,max-size=-1,timeout=60,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/Locket_Gold.js
+deleteHeader = type=http-request,pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers),script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/deleteHeader.js,timeout=60
 
 #VSCO
-VSCO = type=http-request,pattern=^https://api.revenuecat.com/.+/(receipts$|subscribers/?(.*?)*$),script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/VSCO.js,requires-body=true,timeout=60
+VSCO = type=http-request,pattern=^https://api.revenuecat.com/.+/(receipts$|subscribers/?(.*?)*$),script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/VSCO.js,requires-body=true,timeout=60
 
 #Lightroom
-Lightroom = type=http-response,pattern=^https:\/\/photos\.adobe\.io\/v\d\/accounts,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/lightroom.js,script-update-interval=-1
+Lightroom = type=http-response,pattern=^https:\/\/photos\.adobe\.io\/v\d\/accounts,requires-body=1,max-size=0,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/lightroom.js,script-update-interval=-1
 
 #Duolingo
-Duolingo = type=http-response,pattern=^https:\/\/.*\.duolingo\.com\/.*\/users\/.*,requires-body=1,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/Duolingo.js
+Duolingo = type=http-response,pattern=^https:\/\/.*\.duolingo\.com\/.*\/users\/.*,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/Duolingo.js
 
 #SNOW & EPIK
-Snow = type=http-response,pattern=^https?:\/\/user-snow-api\.snow\.me\/v\d\/purchase\/subscription\/subscriber\/status,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/Snow.js,requires-body=true,max-size=-1,timeout=60
+Snow = type=http-response,pattern=^https?:\/\/user-snow-api\.snow\.me\/v\d\/purchase\/subscription\/subscriber\/status,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/Snow.js,requires-body=true,max-size=-1,timeout=60
 
 #Meitu XiuXiu
-Meitu = type=http-response,pattern=^https?:\/\/(h5|api)\.xiuxiu\.meitu\.com\/v\d\/(h\d\/vip|vip|user)\/,requires-body=1,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/MeiTuXiuXiu.js
+Meitu = type=http-response,pattern=^https?:\/\/(h5|api)\.xiuxiu\.meitu\.com\/v\d\/(h\d\/vip|vip|user)\/,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/MeiTuXiuXiu.js
 
 #PicsArt
-PicsArt = type=http-request,pattern=^https:\/\/api\.picsart\.com\/gw-v2\/shop\/subscription\/apple\/purchases,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/PicsArt.js,requires-body=true,timeout=60
-PicsArtStorages = type=http-response,pattern=^https:\/\/api\.picsart\.com\/gw-v2\/cloud-storage\/v1\/me\/storages,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/PicsArtStorages.js,requires-body=1,max-size=0
+PicsArt = type=http-request,pattern=^https:\/\/api\.picsart\.com\/gw-v2\/shop\/subscription\/apple\/purchases,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/PicsArt.js,requires-body=true,timeout=60
+PicsArtStorages = type=http-response,pattern=^https:\/\/api\.picsart\.com\/gw-v2\/cloud-storage\/v1\/me\/storages,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/PicsArtStorages.js,requires-body=1,max-size=0
 
 #Wink
-Wink = type=http-response,pattern=^https?:\/\/api-sub\.meitu\.com\/v2\/user\/vip_info_by_group\.json,requires-body=1,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/WinkVipCrack.js
+Wink = type=http-response,pattern=^https?:\/\/api-sub\.meitu\.com\/v2\/user\/vip_info_by_group\.json,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/WinkVipCrack.js
 
 #Truecaller
-Truecaller = type=http-response,pattern=^https://premium-(.+)\.truecaller\.com/v\d/(subscriptions|products\/apple),requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/TrueCaller.js
+Truecaller = type=http-response,pattern=^https://premium-(.+)\.truecaller\.com/v\d/(subscriptions|products\/apple),requires-body=1,max-size=0,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/TrueCaller.js
 
 #Kinemaster
-Kinemaster = type=http-response,pattern=^https:\/\/api-account\.kinemasters\.com\/v\d\/user\/subscribe$,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/Kinemaster.js
+Kinemaster = type=http-response,pattern=^https:\/\/api-account\.kinemasters\.com\/v\d\/user\/subscribe$,requires-body=1,max-size=0,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/Kinemaster.js
 
 #CamScanner
-Camscanner = type=http-response,pattern=https:\/\/(api|api-cs.*)\.intsig\.net\/purchase\/cs\/query_prop,requires-body=1,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/camScanner.js
+Camscanner = type=http-response,pattern=https:\/\/(api|api-cs.*)\.intsig\.net\/purchase\/cs\/query_prop,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/camScanner.js
 
 #BeautyPlus
-BeautyPlus = type=http-response,pattern=https:\/\/(api\.mr\.pixocial\.com\/v1\/manual_unlock|newbeee-api\.beautyplus\.com\/api\/v1\/asset\/balance),requires-body=true,max-size=-1,timeout=60,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/BeautyPlus.js
+BeautyPlus = type=http-response,pattern=https:\/\/(api\.mr\.pixocial\.com\/v1\/manual_unlock|newbeee-api\.beautyplus\.com\/api\/v1\/asset\/balance),requires-body=true,max-size=-1,timeout=60,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/BeautyPlus.js
 
 #Alight Motion
-AlightMotion = type=http-response,pattern=^https:\/\/us-central1-alight-creative\.cloudfunctions\.net\/getAccountStatusAndLicenses,requires-body=true,max-size=131072,timeout=10,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/AlightMotion.js
+AlightMotion = type=http-response,pattern=^https:\/\/us-central1-alight-creative\.cloudfunctions\.net\/getAccountStatusAndLicenses,requires-body=true,max-size=131072,timeout=10,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/AlightMotion.js
 
 #NhacCuaTui
-NhacCuaTui = type=http-response,pattern=^https:\/\/graph\.nhaccuatui\.com\/v\d\/user\/info,requires-body=1,script-path=https://raw.githubusercontent.com/gnuolcud/Module_IOS/refs/heads/main/js/nhaccuatui.js
+NhacCuaTui = type=http-response,pattern=^https:\/\/graph\.nhaccuatui\.com\/v\d\/user\/info,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/gnuolcud/Module_IOS@main/js/nhaccuatui.js
 
 [MITM]
 hostname = %APPEND%, *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, s.youtube.com, -redirector*.googlevideo.com, premium*.truecaller.com, sub.store, api.revenuecat.com, api-mobile.soundcloud.com, api.picsart.com, us-central1-alight-creative.cloudfunctions.net, api-sub.meitu.com, photos.adobe.io, ap*.intsig.net, api-account.kinemasters.com, api.mr.pixocial.com, newbeee-api.beautyplus.com, user-snow-api.snow.me, h5.xiuxiu.meitu.com, api.xiuxiu.meitu.com, graph.nhaccuatui.com, *.duolingo.com, spclient.wg.spotify.com, *spclient.spotify.com
